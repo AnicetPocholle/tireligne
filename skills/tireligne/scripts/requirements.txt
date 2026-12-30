@@ -1,0 +1,5 @@
+ezdxf>=1.4,<2
+numpy>=1.26
+matplotlib>=3.8
+pillow>=10
+fonttools>=4.50

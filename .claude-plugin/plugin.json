@@ -1,0 +1,8 @@
+{
+  "name": "tireligne",
+  "version": "0.1.0",
+  "description": "Describe a technical drawing, get an editable DXF and a scaled PDF with your own title block. Works in your language.",
+  "author": { "name": "Tireligne" },
+  "license": "MIT",
+  "keywords": ["technical-drawing", "title-block", "floor-plan", "dxf", "plan", "cartouche", "dessin technique", "bâtiment", "cad"]
+}

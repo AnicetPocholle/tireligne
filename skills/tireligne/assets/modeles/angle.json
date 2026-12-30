@@ -1,0 +1,683 @@
+{
+ "nom": "Angle",
+ "ancrage": "angle",
+ "police": "Arial",
+ "couleurs": {
+  "encre": "#12263f",
+  "accent": "#c5351c",
+  "second": "#5b6a7c",
+  "clair": "#eef2f6",
+  "trait": "#12263f"
+ },
+ "arbres": {
+  "colonne": {
+   "d": "v",
+   "c": [
+    {
+     "type": "logo",
+     "champ": "entreprise",
+     "t": 56
+    },
+    {
+     "type": "champ",
+     "champ": "entreprise",
+     "lib": "",
+     "h": 6,
+     "gras": 1,
+     "t": 13
+    },
+    {
+     "type": "champ",
+     "champ": "coordonnees",
+     "lib": "",
+     "h": 2.8,
+     "t": 19
+    },
+    {
+     "d": "h",
+     "t": 30,
+     "c": [
+      {
+       "type": "logo",
+       "champ": "client",
+       "lib": "Maître d’ouvrage"
+      },
+      {
+       "type": "logo",
+       "champ": "partenaire",
+       "lib": "Architecte"
+      }
+     ]
+    },
+    {
+     "type": "libre",
+     "champ": "legende"
+    },
+    {
+     "type": "champ",
+     "champ": "affaire",
+     "lib": "Affaire",
+     "h": 5,
+     "gras": 1,
+     "t": 20
+    },
+    {
+     "type": "champ",
+     "champ": "adresse",
+     "lib": "Adresse du chantier",
+     "h": 3.2,
+     "t": 16
+    },
+    {
+     "type": "champ",
+     "champ": "titre",
+     "lib": "Titre du plan",
+     "h": 7.5,
+     "gras": 1,
+     "t": 31
+    },
+    {
+     "type": "indices",
+     "champ": "indices",
+     "t": 42
+    },
+    {
+     "d": "h",
+     "t": 13,
+     "c": [
+      {
+       "type": "champ",
+       "champ": "phase",
+       "lib": "Phase",
+       "gras": 1
+      },
+      {
+       "type": "champ",
+       "champ": "echelle",
+       "lib": "Échelle",
+       "gras": 1
+      },
+      {
+       "type": "champ",
+       "champ": "format",
+       "lib": "Format",
+       "gras": 1
+      },
+      {
+       "type": "champ",
+       "champ": "lot",
+       "lib": "Lot",
+       "cache": 1
+      },
+      {
+       "type": "champ",
+       "champ": "niveau",
+       "lib": "Niveau",
+       "cache": 1
+      },
+      {
+       "type": "champ",
+       "champ": "noaffaire",
+       "lib": "N° d’affaire",
+       "cache": 1
+      }
+     ]
+    },
+    {
+     "d": "h",
+     "t": 13,
+     "c": [
+      {
+       "type": "champ",
+       "champ": "dessine",
+       "lib": "Dessiné"
+      },
+      {
+       "type": "champ",
+       "champ": "verifie",
+       "lib": "Vérifié"
+      },
+      {
+       "type": "champ",
+       "champ": "date",
+       "lib": "Date"
+      }
+     ]
+    },
+    {
+     "d": "h",
+     "t": 30,
+     "c": [
+      {
+       "type": "champ",
+       "champ": "numero",
+       "lib": "Plan n°",
+       "h": 13,
+       "gras": 1,
+       "fond": "accent"
+      },
+      {
+       "type": "champ",
+       "champ": "indice",
+       "lib": "Indice",
+       "h": 13,
+       "t": 31.5,
+       "gras": 1,
+       "fond": "accent"
+      }
+     ]
+    }
+   ]
+  },
+  "angle": {
+   "d": "v",
+   "c": [
+    {
+     "type": "indices",
+     "champ": "indices",
+     "t": 28
+    },
+    {
+     "d": "h",
+     "c": [
+      {
+       "d": "v",
+       "t": 62,
+       "c": [
+        {
+         "type": "logo",
+         "champ": "entreprise"
+        },
+        {
+         "type": "champ",
+         "champ": "entreprise",
+         "lib": "",
+         "h": 4.5,
+         "gras": 1,
+         "t": 11
+        },
+        {
+         "type": "champ",
+         "champ": "coordonnees",
+         "lib": "",
+         "h": 2.5,
+         "t": 18
+        }
+       ]
+      },
+      {
+       "d": "v",
+       "c": [
+        {
+         "d": "h",
+         "t": 24,
+         "c": [
+          {
+           "type": "logo",
+           "champ": "client",
+           "lib": "Maître d’ouvrage",
+           "cache": 1
+          },
+          {
+           "type": "logo",
+           "champ": "partenaire",
+           "lib": "Architecte",
+           "cache": 1
+          }
+         ]
+        },
+        {
+         "type": "champ",
+         "champ": "affaire",
+         "lib": "Affaire",
+         "h": 4.2,
+         "gras": 1,
+         "t": 15
+        },
+        {
+         "type": "champ",
+         "champ": "adresse",
+         "lib": "Adresse du chantier",
+         "h": 3,
+         "t": 13,
+         "cache": 1
+        },
+        {
+         "type": "champ",
+         "champ": "titre",
+         "lib": "Titre du plan",
+         "h": 6.5,
+         "gras": 1
+        },
+        {
+         "d": "h",
+         "t": 13,
+         "c": [
+          {
+           "type": "champ",
+           "champ": "dessine",
+           "lib": "Dessiné"
+          },
+          {
+           "type": "champ",
+           "champ": "verifie",
+           "lib": "Vérifié"
+          },
+          {
+           "type": "champ",
+           "champ": "date",
+           "lib": "Date"
+          },
+          {
+           "type": "champ",
+           "champ": "phase",
+           "lib": "Phase",
+           "gras": 1,
+           "cache": 1
+          },
+          {
+           "type": "champ",
+           "champ": "lot",
+           "lib": "Lot",
+           "cache": 1
+          },
+          {
+           "type": "champ",
+           "champ": "niveau",
+           "lib": "Niveau",
+           "cache": 1
+          },
+          {
+           "type": "champ",
+           "champ": "noaffaire",
+           "lib": "N° d’affaire",
+           "cache": 1
+          }
+         ]
+        },
+        {
+         "d": "h",
+         "t": 21,
+         "c": [
+          {
+           "type": "champ",
+           "champ": "echelle",
+           "lib": "Échelle",
+           "gras": 1,
+           "t": 26
+          },
+          {
+           "type": "champ",
+           "champ": "format",
+           "lib": "Format",
+           "gras": 1,
+           "t": 22
+          },
+          {
+           "type": "champ",
+           "champ": "numero",
+           "lib": "Plan n°",
+           "h": 8,
+           "gras": 1,
+           "fond": "accent"
+          },
+          {
+           "type": "champ",
+           "champ": "indice",
+           "lib": "Ind.",
+           "h": 8,
+           "t": 20,
+           "gras": 1,
+           "fond": "accent"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "bande": {
+   "d": "h",
+   "c": [
+    {
+     "type": "logo",
+     "champ": "entreprise",
+     "t": 62
+    },
+    {
+     "d": "v",
+     "t": 72,
+     "c": [
+      {
+       "type": "champ",
+       "champ": "entreprise",
+       "lib": "",
+       "h": 5,
+       "gras": 1
+      },
+      {
+       "type": "champ",
+       "champ": "coordonnees",
+       "lib": "",
+       "h": 2.6,
+       "p": 1.7
+      }
+     ]
+    },
+    {
+     "d": "v",
+     "t": 52,
+     "c": [
+      {
+       "type": "logo",
+       "champ": "client",
+       "lib": "Maître d’ouvrage"
+      },
+      {
+       "type": "logo",
+       "champ": "partenaire",
+       "lib": "Architecte",
+       "cache": 1
+      }
+     ]
+    },
+    {
+     "d": "v",
+     "p": 1.5,
+     "c": [
+      {
+       "type": "champ",
+       "champ": "affaire",
+       "lib": "Affaire",
+       "h": 4.5,
+       "gras": 1
+      },
+      {
+       "type": "champ",
+       "champ": "adresse",
+       "lib": "Adresse du chantier",
+       "h": 3,
+       "cache": 1
+      },
+      {
+       "type": "champ",
+       "champ": "titre",
+       "lib": "Titre du plan",
+       "h": 7,
+       "gras": 1,
+       "p": 1.5
+      }
+     ]
+    },
+    {
+     "type": "indices",
+     "champ": "indices",
+     "p": 1.2
+    },
+    {
+     "d": "v",
+     "t": 84,
+     "c": [
+      {
+       "d": "h",
+       "c": [
+        {
+         "type": "champ",
+         "champ": "phase",
+         "lib": "Phase",
+         "gras": 1
+        },
+        {
+         "type": "champ",
+         "champ": "echelle",
+         "lib": "Échelle",
+         "gras": 1
+        },
+        {
+         "type": "champ",
+         "champ": "format",
+         "lib": "Format",
+         "gras": 1
+        },
+        {
+         "type": "champ",
+         "champ": "lot",
+         "lib": "Lot",
+         "cache": 1
+        },
+        {
+         "type": "champ",
+         "champ": "niveau",
+         "lib": "Niveau",
+         "cache": 1
+        },
+        {
+         "type": "champ",
+         "champ": "noaffaire",
+         "lib": "N° d’affaire",
+         "cache": 1
+        }
+       ]
+      },
+      {
+       "d": "h",
+       "c": [
+        {
+         "type": "champ",
+         "champ": "dessine",
+         "lib": "Dessiné"
+        },
+        {
+         "type": "champ",
+         "champ": "verifie",
+         "lib": "Vérifié"
+        },
+        {
+         "type": "champ",
+         "champ": "date",
+         "lib": "Date"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "d": "v",
+     "t": 64,
+     "c": [
+      {
+       "type": "champ",
+       "champ": "numero",
+       "lib": "Plan n°",
+       "h": 11,
+       "gras": 1,
+       "fond": "accent"
+      },
+      {
+       "type": "champ",
+       "champ": "indice",
+       "lib": "Indice",
+       "h": 8,
+       "t": 20,
+       "gras": 1,
+       "fond": "accent"
+      }
+     ]
+    }
+   ]
+  },
+  "pied": {
+   "d": "h",
+   "c": [
+    {
+     "d": "v",
+     "c": [
+      {
+       "type": "logo",
+       "champ": "entreprise"
+      },
+      {
+       "type": "champ",
+       "champ": "entreprise",
+       "lib": "",
+       "h": 4.5,
+       "gras": 1,
+       "t": 11
+      },
+      {
+       "type": "champ",
+       "champ": "coordonnees",
+       "lib": "",
+       "h": 2.6,
+       "t": 19
+      }
+     ]
+    },
+    {
+     "d": "v",
+     "p": 1.5,
+     "c": [
+      {
+       "d": "h",
+       "t": 24,
+       "c": [
+        {
+         "type": "logo",
+         "champ": "client",
+         "lib": "Maître d’ouvrage"
+        },
+        {
+         "type": "logo",
+         "champ": "partenaire",
+         "lib": "Architecte",
+         "cache": 1
+        }
+       ]
+      },
+      {
+       "type": "champ",
+       "champ": "affaire",
+       "lib": "Affaire",
+       "h": 4.2,
+       "gras": 1,
+       "t": 16
+      },
+      {
+       "type": "champ",
+       "champ": "adresse",
+       "lib": "Adresse du chantier",
+       "h": 3,
+       "t": 13,
+       "cache": 1
+      },
+      {
+       "type": "champ",
+       "champ": "titre",
+       "lib": "Titre du plan",
+       "h": 6.5,
+       "gras": 1
+      }
+     ]
+    },
+    {
+     "d": "v",
+     "p": 1.45,
+     "c": [
+      {
+       "type": "indices",
+       "champ": "indices",
+       "t": 28
+      },
+      {
+       "d": "h",
+       "t": 14,
+       "c": [
+        {
+         "type": "champ",
+         "champ": "phase",
+         "lib": "Phase",
+         "gras": 1
+        },
+        {
+         "type": "champ",
+         "champ": "echelle",
+         "lib": "Échelle",
+         "gras": 1
+        },
+        {
+         "type": "champ",
+         "champ": "format",
+         "lib": "Format",
+         "gras": 1
+        },
+        {
+         "type": "champ",
+         "champ": "lot",
+         "lib": "Lot",
+         "cache": 1
+        },
+        {
+         "type": "champ",
+         "champ": "niveau",
+         "lib": "Niveau",
+         "cache": 1
+        },
+        {
+         "type": "champ",
+         "champ": "noaffaire",
+         "lib": "N° d’affaire",
+         "cache": 1
+        }
+       ]
+      },
+      {
+       "d": "h",
+       "t": 14,
+       "c": [
+        {
+         "type": "champ",
+         "champ": "dessine",
+         "lib": "Dessiné"
+        },
+        {
+         "type": "champ",
+         "champ": "verifie",
+         "lib": "Vérifié"
+        },
+        {
+         "type": "champ",
+         "champ": "date",
+         "lib": "Date"
+        }
+       ]
+      },
+      {
+       "d": "h",
+       "c": [
+        {
+         "type": "champ",
+         "champ": "numero",
+         "lib": "Plan n°",
+         "h": 9,
+         "gras": 1,
+         "fond": "accent"
+        },
+        {
+         "type": "champ",
+         "champ": "indice",
+         "lib": "Ind.",
+         "h": 9,
+         "t": 24,
+         "gras": 1,
+         "fond": "accent"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

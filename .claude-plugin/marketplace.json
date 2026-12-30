@@ -1,0 +1,8 @@
+{
+  "name": "tireligne",
+  "description": "Technical drawings in DXF and PDF, with your own title block.",
+  "owner": { "name": "Tireligne" },
+  "plugins": [
+    { "name": "tireligne", "source": "./", "description": "Describe a technical drawing, get an editable DXF and a scaled PDF with your own title block. Works in your language." }
+  ]
+}
