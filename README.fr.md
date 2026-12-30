@@ -19,6 +19,16 @@ Tireligne est une compétence gratuite pour Claude Code, Codex et Antigravity. E
 
 Chaque plan vient du seul message cité au-dessus, avec Claude Opus 5.6. Les entreprises sont inventées. Les fichiers sont donnés tels quels, et aucun n’a été vérifié par un professionnel.
 
+### Une maison de plain-pied, en français
+
+> Je veux construire une petite maison de plain-pied d'environ 90 m² : séjour avec cuisine ouverte plein sud, 3 chambres, salle de bain, WC séparé, cellier et une terrasse. Fais-moi le plan meublé, la façade sud et une coupe.
+
+[![Une maison de plain-pied, en français](examples/house.png)](examples/house.pdf)
+
+[![Une maison de plain-pied, en français, 2](examples/house-2.png)](examples/house.pdf)
+
+Deux feuilles : plan meublé avec les surfaces, façade sud et coupe. [PDF](examples/house.pdf) · [DXF](examples/house.dxf)
+
 ### Un café de 30 places, en espagnol
 
 > Quiero montar una cafetería en un local de 12 x 7 m, con barra, cocina pequeña, aseo accesible y unas 30 plazas. Hazme la planta con el mobiliario y una sección.

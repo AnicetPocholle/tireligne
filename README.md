@@ -21,6 +21,16 @@ Speak your own language: it answers and draws in the same one. The title block p
 
 Each drawing came from the single message quoted above it, with Claude Opus 5.6. The companies are invented. The files are given as they came out, and none has been checked by a professional.
 
+### A single-storey house, in French
+
+> Je veux construire une petite maison de plain-pied d'environ 90 m² : séjour avec cuisine ouverte plein sud, 3 chambres, salle de bain, WC séparé, cellier et une terrasse. Fais-moi le plan meublé, la façade sud et une coupe.
+
+[![A single-storey house, in French](examples/house.png)](examples/house.pdf)
+
+[![A single-storey house, in French, 2](examples/house-2.png)](examples/house.pdf)
+
+Two sheets: furnished plan with areas, south elevation and section. [PDF](examples/house.pdf) · [DXF](examples/house.dxf)
+
 ### A 30-seat café, in Spanish
 
 > Quiero montar una cafetería en un local de 12 x 7 m, con barra, cocina pequeña, aseo accesible y unas 30 plazas. Hazme la planta con el mobiliario y una sección.
