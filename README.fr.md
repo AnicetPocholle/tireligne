@@ -95,6 +95,7 @@ Le cartouche sera posé sur tous vos plans. L'échelle et le format se remplisse
 - **Votre langue :** parlez-lui dans la vôtre, il répond et dessine dans la même. La page du cartouche existe en français, anglais, allemand, italien, espagnol, portugais, néerlandais, polonais et roumain.
 - **Faites vérifier chaque plan par un professionnel avant de l'exécuter.** L'IA peut se tromper. Tireligne dessine : il ne calcule pas une structure et ne garantit aucune conformité.
 - Vos fichiers sont lus par l'IA que vous utilisez. Vérifiez que vous avez le droit de les lui confier.
+- Essayé sous Windows avec Claude Code et Codex. Mac, Linux et Antigravity devraient fonctionner, mais n’ont pas encore été essayés : dites-nous ce qu’il en est.
 - Unités métriques et feuilles A0 à A4. Pieds, pouces et formats américains ne sont pas encore gérés.
 - Tireligne lit et écrit le DXF. Pour un DWG, enregistrez-le d'abord en DXF.
 - Votre cartouche est rangé sur votre ordinateur, dans le dossier `.tireligne` de votre dossier personnel.

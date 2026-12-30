@@ -96,6 +96,7 @@ Your title block goes on every drawing. Scale and sheet size fill themselves in.
 
 - **Have every drawing checked by a qualified professional before building from it.** AI makes mistakes. Tireligne draws: it does not design structures and does not guarantee compliance with any standard.
 - Your files are read by the AI you use. Make sure you are allowed to share them with it.
+- Tested on Windows with Claude Code and Codex. Mac, Linux and Antigravity should work but have not been tested yet: tell us how it goes.
 - Metric units and A0 to A4 sheets. Feet and inches and US sheet sizes are not supported yet.
 - Tireligne reads and writes DXF. Save a DWG as DXF first.
 - Your title block stays on your computer, in the `.tireligne` folder of your home directory.
