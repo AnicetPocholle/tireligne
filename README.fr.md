@@ -1,4 +1,4 @@
-# Tireligne
+# Tireligne : vos plans et dessins techniques avec l’IA
 
 [English](README.md) · Français
 
@@ -98,6 +98,10 @@ Le cartouche sera posé sur tous vos plans. L'échelle et le format se remplisse
 - Unités métriques et feuilles A0 à A4. Pieds, pouces et formats américains ne sont pas encore gérés.
 - Tireligne lit et écrit le DXF. Pour un DWG, enregistrez-le d'abord en DXF.
 - Votre cartouche est rangé sur votre ordinateur, dans le dossier `.tireligne` de votre dossier personnel.
+
+## Votre avis
+
+Un problème, ou un plan réussi ? [Écrivez-le ici](https://github.com/AnicetPocholle/tireligne/issues), dans votre langue. Si Tireligne vous a aidé, une étoile aide les autres à le trouver.
 
 ## Licence
 

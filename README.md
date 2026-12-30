@@ -1,4 +1,4 @@
-# Tireligne
+# Tireligne: floor plans and technical drawings with AI
 
 English · [Français](README.fr.md)
 
@@ -99,6 +99,10 @@ Your title block goes on every drawing. Scale and sheet size fill themselves in.
 - Metric units and A0 to A4 sheets. Feet and inches and US sheet sizes are not supported yet.
 - Tireligne reads and writes DXF. Save a DWG as DXF first.
 - Your title block stays on your computer, in the `.tireligne` folder of your home directory.
+
+## Feedback
+
+Something went wrong, or a drawing came out great? [Open an issue](https://github.com/AnicetPocholle/tireligne/issues), in any language. If Tireligne helped you, a star helps others find it.
 
 ## Licence
 

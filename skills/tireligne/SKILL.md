@@ -1,6 +1,6 @@
 ---
 name: tireligne
-description: Dessine et modifie des plans techniques de bâtiment, de chantier et d'industrie en DXF et PDF, avec vraies cotes, calques, mise en page à l'échelle et le cartouche de la personne. À utiliser pour créer un plan, une coupe, une façade ou un détail, reprendre un plan DXF existant, ajouter un lot sur le plan d'un autre, créer, reprendre ou poser un cartouche, démarrer ou découvrir Tireligne, contrôler un DXF ou l'exporter en PDF. Use when the user asks to draw or edit technical, architectural, construction or fabrication drawings, DXF/CAD files, floor plans, sections, or title blocks.
+description: Draw and edit technical drawings as editable DXF and scaled PDF, with real dimensions, layers and the user's own title block. Use when the user asks for a floor plan, section, elevation, detail, architectural, construction, civil engineering or fabrication drawing, wants to edit a DXF/CAD file, add their trade to a plan they received, create or rebuild a title block, export a DXF to PDF, or start Tireligne. En français, dessine et modifie des plans de bâtiment, de chantier et d'atelier (plan, coupe, façade, détail, lot sur le plan d'un autre, cartouche) ; à utiliser aussi pour « Démarre Tireligne ».
 license: MIT
 ---
 
